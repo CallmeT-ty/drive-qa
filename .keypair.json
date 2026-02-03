@@ -1,0 +1,25 @@
+{
+  "keyPair": {
+    "publicKey": {
+      "key_ops": [
+        "verify"
+      ],
+      "ext": true,
+      "kty": "EC",
+      "x": "2wDKVzkjtwKX8LoESdbuBDHQPDGxBiJM_ZHP2ocig0o",
+      "y": "GRjYUmj8pS3Vzsv2K-m9S9j_nxipbLuo9TfjBvYETlU",
+      "crv": "P-256"
+    },
+    "privateKey": {
+      "key_ops": [
+        "sign"
+      ],
+      "ext": true,
+      "kty": "EC",
+      "x": "2wDKVzkjtwKX8LoESdbuBDHQPDGxBiJM_ZHP2ocig0o",
+      "y": "GRjYUmj8pS3Vzsv2K-m9S9j_nxipbLuo9TfjBvYETlU",
+      "crv": "P-256",
+      "d": "pjSSwGbhXc9MVAZkmrh1wZIVoJgn9MVsVZLKHXGrioA"
+    }
+  }
+}

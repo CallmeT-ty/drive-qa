@@ -1,0 +1,48 @@
+{
+    "name": "last-qa",
+    "description": "",
+    "category": "",
+    "publisher": {
+        "name": "",
+        "url": ""
+    },
+    "documentModels": [
+        {
+            "id": "sales-funnel",
+            "name": "SalesFunnel"
+        },
+        {
+            "id": "contact",
+            "name": "Contact"
+        }
+    ],
+    "editors": [
+        {
+            "id": "sales-funnel-app",
+            "name": "SalesFunnelApp",
+            "documentTypes": [
+                "sales-funnel"
+            ]
+        },
+        {
+            "id": "contact-editor",
+            "name": "ContactEditor",
+            "documentTypes": [
+                "contact"
+            ]
+        }
+    ],
+    "apps": [
+        {
+            "id": "sales-funnel-app",
+            "name": "Sales Funnel",
+            "description": "A sales funnel management application with three stages: Discovered, In Contact, and Deal Closed",
+            "documentTypes": [
+                "sales-funnel"
+            ],
+            "driveEditor": "sales-funnel-app"
+        }
+    ],
+    "subgraphs": [],
+    "importScripts": []
+}
